@@ -1,1 +1,0 @@
-[swagger link](https://app.swaggerhub.com/apis-docs/TOAUR6802/concert/1.0.0)
